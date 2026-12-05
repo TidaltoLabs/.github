@@ -14,14 +14,25 @@
 
 ---
 
-TidaltoLabs 是潮汐之上的工作室品牌，以下是当前公开的项目。
+TidaltoLabs 是潮汐之上的工作室品牌，项目分为 Agent 工具链与 Markdown 文档引擎两个方向。
 
-## 项目
+## Agent 工具链
 
 | 项目 | 说明 |
 | --- | --- |
 | [tidalto-plugins](https://github.com/TidaltoLabs/tidalto-plugins) | 官方多宿主 Agent 插件市场（eng-system / brand-kit-maker 等），支持 Claude Code / Codex / Cursor / Copilot / Antigravity / ZCode / DSH |
+
+## Markdown 文档引擎
+
+[墨呈 MorphDoc](https://github.com/TidaltoLabs/MorphDoc) 的产品能力拆分出的可复用组件仓库。
+
+| 项目 | 说明 |
+| --- | --- |
 | [MorphDoc](https://github.com/TidaltoLabs/MorphDoc) | 墨呈：一稿多式，即写即呈。面向结构化 Markdown 的主题化文档创作与发布工具 |
+| [paging-engine](https://github.com/TidaltoLabs/paging-engine) | 基于 Paged.js 的通用分页引擎与 Markdown 内容块扩展 |
+| [markdown-themes](https://github.com/TidaltoLabs/markdown-themes) | Markdown 主题引擎与独立主题包 |
+| [paging-pdf](https://github.com/TidaltoLabs/paging-pdf) | 基于分页结果的 Node.js 与 Electron PDF 导出 |
+| [markdown-echarts](https://github.com/TidaltoLabs/markdown-echarts) | 为 Markdown 增加安全、可验证的 ECharts YAML 围栏，并在浏览器中渲染为 SVG |
 
 ## 联系
 

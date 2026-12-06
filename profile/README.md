@@ -24,15 +24,18 @@ TidaltoLabs 是潮汐之上的工作室品牌，项目分为 Agent 工具链与 
 
 ## Markdown 文档引擎
 
-[墨呈 MorphDoc](https://github.com/TidaltoLabs/MorphDoc) 的产品能力拆分出的可复用组件仓库。
+围绕 [墨呈 MorphDoc](https://github.com/TidaltoLabs/MorphDoc) 演进出的文档创作应用、可复用组件仓库以及跨仓协同入口 [markdown-kit](https://github.com/TidaltoLabs/markdown-kit)。
 
 | 项目 | 说明 |
 | --- | --- |
 | [MorphDoc](https://github.com/TidaltoLabs/MorphDoc) | 墨呈：一稿多式，即写即呈。面向结构化 Markdown 的主题化文档创作与发布工具 |
-| [paging-engine](https://github.com/TidaltoLabs/paging-engine) | 基于 Paged.js 的通用分页引擎与 Markdown 内容块扩展 |
-| [markdown-themes](https://github.com/TidaltoLabs/markdown-themes) | Markdown 主题引擎与独立主题包 |
-| [paging-pdf](https://github.com/TidaltoLabs/paging-pdf) | 基于分页结果的 Node.js 与 Electron PDF 导出 |
+| [markdown-kit](https://github.com/TidaltoLabs/markdown-kit) | Markdown 与文档引擎生态协同总仓，统一聚合各组件子仓并提供跨仓同步、校验与版本矩阵脚本 |
+| [markdown-stream](https://github.com/TidaltoLabs/markdown-stream) | 框架无关的 Markdown 流式增量分块、防闪烁修补与可扩展自定义围栏渲染引擎 |
+| [markdown-block-styler](https://github.com/TidaltoLabs/markdown-block-styler) | markdown-it 声明式块级渲染注册表与可扩展自定义围栏插件 |
 | [markdown-echarts](https://github.com/TidaltoLabs/markdown-echarts) | 为 Markdown 增加安全、可验证的 ECharts YAML 围栏，并在浏览器中渲染为 SVG |
+| [markdown-themes](https://github.com/TidaltoLabs/markdown-themes) | Markdown 主题引擎与独立主题包 |
+| [paging-engine](https://github.com/TidaltoLabs/paging-engine) | 基于 Paged.js 的通用分页引擎与 Markdown 内容块扩展 |
+| [paging-pdf](https://github.com/TidaltoLabs/paging-pdf) | 基于分页结果的 Node.js 与 Electron PDF 导出 |
 
 ## 联系
 
